@@ -1,22 +1,16 @@
 # Nater - 专业 Android NAT 穿透代理客户端
 
-<div align="center">
-
-![Nater](images/1.jpg)
-
 **基于 GoProxy SDK 构建的专业级 NAT 穿透解决方案**
 
 [![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](LICENSE)
-
-</div>
 
 ---
 
 ## 项目简介
 
-Nater 是一款专为 Android 平台设计的 NAT 穿透代理客户端，基于业界领先的 [GoProxy SDK](https://github.com/snail007/goproxy-sdk-commercial) 构建。
+Nater 是一款专为 Android 平台设计的流量出口网关，基于业界领先的 [GoProxy SDK](https://github.com/snail007/goproxy-sdk-commercial) 构建。
 
-通过先进的 NAT 穿透技术，Nater 能够帮助用户在任何网络环境下建立稳定、安全的 HTTP 代理连接，支持端口映射与持久化服务运行。
+通过先进的 NAT 穿透技术，Nater 能够将Android设备打造为高性能流量出口节点，支持 HTTP 代理服务与端口映射，实现安全、稳定的数据转发。
 
 ---
 
@@ -24,8 +18,9 @@ Nater 是一款专为 Android 平台设计的 NAT 穿透代理客户端，基于
 
 | 功能 | 描述 |
 |------|------|
+| **流量出口** | 将 Android 设备打造为高性能 HTTP 代理流量出口节点 |
 | **NAT 穿透** | 智能穿透各类 NAT 环境，自动适应复杂网络架构 |
-| **HTTP 代理** | 高性能 HTTP 代理服务，支持认证与加密传输 |
+| **HTTP 代理** | 高性能代理服务，支持认证与加密传输 |
 | **端口映射** | 灵活配置本地与远程端口映射规则 |
 | **后台运行** | 支持前台服务模式，系统重启后自动恢复连接 |
 | **智能省电** | 自动适配系统省电策略，确保服务持续在线 |
@@ -112,8 +107,8 @@ A: 请在设置页面启用「内网穿透服务自启动」选项，并确保�
 
 ## 开发者
 
-[Nater Team](https://github.com/snail007)
+[snail007](https://github.com/snail007)
 
 ---
 
-*Nater - 专业级 NAT 穿透代理解决方案*
+*Nater - Android 流量出口网关*
