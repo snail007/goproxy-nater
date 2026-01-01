@@ -2,8 +2,6 @@
 
 **基于 GoProxy SDK 构建的专业级 NAT 穿透解决方案**
 
-[![License](https://img.shields.io/badge/License-Proprietary-blue.svg)](LICENSE)
-
 ---
 
 ## 项目简介
