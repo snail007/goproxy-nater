@@ -1,0 +1,17 @@
+# Local configuration
+local.properties
+
+# Signing
+*.jks
+*.keystore
+
+# Build outputs
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+
+# Gradle
+.gradle/

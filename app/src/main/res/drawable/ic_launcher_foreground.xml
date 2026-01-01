@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 盾牌形状 -->
+    <path
+        android:fillColor="#64B5F6"
+        android:pathData="M54,24L30,34v18c0,16.5 10.2,31.9 24,36c13.8,-4.1 24,-19.5 24,-36V34L54,24z" />
+    <!-- 盾牌内部 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28L34,37v14c0,14.5 8.7,28.2 20,31.8c11.3,-3.6 20,-17.3 20,-31.8V37L54,28z" />
+    <!-- 连接线/箭头 - 代表穿透 -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M44,50l10,10l10,-10"
+        android:strokeWidth="4"
+        android:strokeColor="#1A237E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M44,62l20,0"
+        android:strokeWidth="4"
+        android:strokeColor="#1A237E"
+        android:strokeLineCap="round" />
+</vector>
